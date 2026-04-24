@@ -4,11 +4,6 @@ run_fdu_pisi.py — Reproduce the FDU-PISI experiment from the paper.
 Iterates over the triads specified by TRIAD_IDS in the 20-node ground-truth
 network. For each triad, builds a structure-derived perturbation panel,
 simulates time-series, trains a fresh PINN, and saves a checkpoint.
-
-Set TRIAD_IDS to range(10) to reproduce the all-10-triads generality
-experiment, or to a single range (e.g. range(7, 8)) to reproduce the
-paper's primary target triad {1, 16, 18}. Set use_forcing=False in the
-run_config block to reproduce the ablation experiment.
 """
 
 import numpy as np
