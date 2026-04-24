@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment
+.env
+
+# Motif bank (large binary files)
+bank/
+
+# Model checkpoints
+checkpoints/
+*.pt
+
+# NumPy / pickle binaries
+*.npy
+*.pkl
+
+# Logs
+*.log
+
+# OS
+.DS_Store
